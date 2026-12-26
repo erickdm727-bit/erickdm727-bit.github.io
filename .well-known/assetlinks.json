@@ -1,0 +1,8 @@
+[{
+  "relation": ["delegate_permission/common.handle_all_urls"],
+  "target": {
+    "namespace": "android_app",
+    "package_name": "com.titanmaker.app",
+    "sha256_cert_fingerprints": ["95:B7:44:AB:C9:44:FA:E9:09:A0:03:B9:F0:E1:F6:A4:35:38:9C:6B:30:13:84:CD:2B:B9:25:90:5F:01:52:18"]
+  }
+}]
